@@ -2,6 +2,7 @@
 
 [![Watch: Mastering Microsoft Azure - Entra Domain Services - Part 1](https://img.youtube.com/vi/42nqSHPUDVM/maxresdefault.jpg)](https://youtu.be/42nqSHPUDVM)
 
+[![Watch: Mastering Microsoft Azure - Entra Domain Services - Part 2](https://img.youtube.com/vi/JghH7g8_grk/maxresdefault.jpg)](https://youtu.be/JghH7g8_grk)
 ---
 
 ## Introduction
